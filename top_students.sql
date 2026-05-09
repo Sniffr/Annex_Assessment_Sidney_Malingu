@@ -1,0 +1,3 @@
+SELECT id, name FROM STUDENT
+ORDER BY score DESC, id ASC
+LIMIT 3;
